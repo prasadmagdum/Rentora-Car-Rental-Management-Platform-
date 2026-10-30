@@ -1,8 +1,8 @@
--Rentora-A Smart Car Rental Platform
+# Rentora-A Smart Car Rental Platform
 
    Rentora is a modern web application that connects car owners and renters, making car rentals fast, easy, and affordable.
 
- Features
+ ## Features
  Secure user authentication (JWT)
  Add, edit, and manage cars (for owners)
  Rent and manage bookings (for users)
@@ -10,14 +10,14 @@
  Owner & admin dashboards
  Real-time notifications and smooth UI & Fully responsive design
 
-Tech Stack
+## Tech Stack
 Frontend: React.js, Tailwind CSS
 Backend: Node.js, Express.js
 Database: MongoDBAtlas
 Auth: JWT Authentication
 Media: ImageKit
 
-Run the project: In Terminal:
+## Run the project: In Terminal:
 cd backend && npm start
 cd frontend && npm run dev
 
@@ -26,6 +26,8 @@ Purpose:Rentora aims to provide a seamless car rental experience, connecting veh
 LinkedIn:https://www.linkedin.com/in/pmagdum/
 
 Gmail:prasadmagdum307@gmail.com
+
+Result:
 
 ![image](https://github.com/prasadmagdum/RENTORA_CARS/blob/aceb0e61f1178661ed022fa7a1089ebfb32fb965/Screenshot%202025-11-13%20112533.png),
 
