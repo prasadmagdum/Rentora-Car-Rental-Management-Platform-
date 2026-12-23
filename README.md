@@ -11,12 +11,9 @@
  Real-time notifications and smooth UI & Fully responsive design
 
 ## Tech Stack
--Frontend: 
-React.js, Tailwind CSS
--Backend: 
-Node.js, Express.js, JWT Authentication,ImageKit
--Database: 
-MongoDBAtlas
+Frontend: React.js, Tailwind CSS
+Backend: Node.js, Express.js, JWT Authentication,ImageKit
+Database: MongoDBAtlas
 
 ## Run the project: In Terminal:
 cd backend && npm start
